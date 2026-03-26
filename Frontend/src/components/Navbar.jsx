@@ -42,7 +42,7 @@ export default function Navbar() {
       <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
         <div className="navbar-inner">
           <a href="#home" className="navbar-logo" onClick={e => handleNav(e, '#home')}>
-            Anusmaya.
+            Devika_K.
           </a>
 
           <div className="navbar-links">

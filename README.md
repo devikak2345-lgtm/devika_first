@@ -1,11 +1,11 @@
-# Anusmaya — Portfolio Website
+# Devika — Portfolio Website
 
 A full-stack portfolio website with modern animations, a contact form backed by MongoDB Atlas, and ready for deployment on **Vercel** (frontend) and **Render** (backend).
 
 ## 🗂 Project Structure
 
 ```
-Anusmaya-portfolio/
+Devika-portfolio/
 ├── Frontend/   ← React + Vite (deploy → Vercel)
 │   ├── src/
 │   │   ├── components/   (Navbar, Hero, About, Skills, Projects, Contact, Footer)

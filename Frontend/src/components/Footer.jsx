@@ -37,7 +37,7 @@ export default function Footer() {
         >
           {/* Brand */}
           <div>
-            <div className="footer-brand-logo">Anusmaya.</div>
+            <div className="footer-brand-logo">Devika.</div>
             <p className="footer-brand-desc">
               Full Stack Developer passionate about building beautiful, performant web applications that make a difference.
             </p>
@@ -86,7 +86,7 @@ export default function Footer() {
           animate={inView ? { opacity: 1 } : {}}
           transition={{ duration: 0.7, delay: 0.3 }}
         >
-          <p className="footer-copy">© {year} Anusmaya. All rights reserved.</p>
+          <p className="footer-copy">© {year} Devika Krishnan. All rights reserved.</p>
           <p className="footer-made">
             Made with <span>♥</span> using React & Node.js
           </p>

@@ -37,7 +37,7 @@ export default function Hero() {
 
           <motion.h1 className="hero-name" variants={item}>
             Hi, I&apos;m{' '}
-            <span className="gradient-text">Anusmaya</span>
+            <span className="gradient-text">Devika </span>
           </motion.h1>
 
           <motion.div className="hero-title" variants={item}>

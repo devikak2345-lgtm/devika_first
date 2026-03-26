@@ -74,7 +74,7 @@ export default function Contact() {
             </p>
 
             {[
-              { icon: '📧', label: 'Email', value: 'anusmaya@email.com' },
+              { icon: '📧', label: 'Email', value: 'devika2345@gmail.com' },
               { icon: '📍', label: 'Location', value: 'India' },
               { icon: '🕒', label: 'Response Time', value: 'Within 24 hours' },
             ].map((item) => (
