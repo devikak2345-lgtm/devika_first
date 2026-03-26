@@ -9,22 +9,26 @@ dotenv.config()
 const app = express()
 const PORT = process.env.PORT || 5000
 
-// ─── CORS ────────────────────────────────────────────────
+// ─── CORS (FIXED) ──────────────────────────────────────────
+// We define the list of allowed websites here
 const allowedOrigins = [
   process.env.ALLOWED_ORIGIN,
   'http://localhost:5173',
-  'http://localhost:4173', // vite preview
+  'http://localhost:4173',
+  'https://devika-first-frontend.onrender.com' // Your live URL
 ].filter(Boolean)
 
 app.use(
   cors({
     origin: (origin, callback) => {
-      // Allow requests with no origin (Postman, mobile apps, etc.)
-      if (!origin) return callback(null, true)
-      if (allowedOrigins.includes(origin)) return callback(null, true)
-      callback(new Error(`CORS policy: origin ${origin} not allowed`))
+      // Allow requests with no origin (like Postman) or if the URL is in our list
+      if (!origin || allowedOrigins.includes(origin)) {
+        callback(null, true)
+      } else {
+        callback(new Error('CORS policy: origin not allowed'))
+      }
     },
-    methods: ['GET', 'POST', 'OPTIONS'],
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     credentials: true,
   })
 )
@@ -60,5 +64,5 @@ app.use((err, _req, res, _next) => {
 
 // ─── Start ────────────────────────────────────────────────
 app.listen(PORT, () => {
-  console.log(`✦ Server running on http://localhost:${PORT}`)
+  console.log(`✦ Server running on port ${PORT}`)
 })
